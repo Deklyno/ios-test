@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"smshapp-dev-01","appId":"1:1024710778791:android:46e10bc1b1597615652082","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"smshapp-dev-01","configurations":{"android":"1:1024710778791:android:46e10bc1b1597615652082","ios":"1:1024710778791:ios:9255e59ef07d1fd3652082"}}}}}}
